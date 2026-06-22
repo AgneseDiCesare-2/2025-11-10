@@ -73,6 +73,8 @@ class Model:
             self._bestValue=score
             self._bestPath=copy.deepcopy(parziale)
 
+        #hi
+
         #ricorsione
         for v in self._grafo.neighbors(parziale[-1]):
             if v not in parziale and self._isAdmissible(v, parziale):
